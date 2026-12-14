@@ -1,0 +1,1 @@
+{"description":"Fastest top-10 word frequency in Node: one Buffer pass, custom open-addressing hash table in typed arrays.","engines":{"node":">=22"},"license":"MIT","name":"top10-wordfreq-1214","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
