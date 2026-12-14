@@ -1,4 +1,5 @@
 // Top-10 word frequency, tuned for least CPU time.
+// Revised after a parent re-run on a synthetic case: output unchanged.
 //
 // Reads the single /input/<id>.in file (directory overridable via
 // MAKEFUN_INPUT_DIR, as the local grader hands it over that way) and writes
